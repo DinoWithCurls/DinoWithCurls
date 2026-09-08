@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋 I'm Aditya</h1>
 <h3 align="center">A passionate software developer from India</h3>
 
-- 💬 Ask me about **React Native, React, Django, PHP and TypeScript** - 📫 How
+- 💬 Ask me about **React Native, React, Django, NodeJS and TypeScript** - 📫 How
 to reach me **adityarajsingh64@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
@@ -152,3 +152,28 @@ to reach me **adityarajsingh64@gmail.com**
   />
 </p>
 
+<h3 align="left">GitHub Activity:</h3>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Personal &mdash; <a href="https://github.com/DinoWithCurls">@DinoWithCurls</a></b>
+      <br /><br />
+      <img
+        src="https://streak-stats.demolab.com?user=DinoWithCurls&theme=dark&hide_border=true&card_width=400"
+        alt="DinoWithCurls contribution streak"
+      />
+    </td>
+    <td align="center" width="50%">
+      <b>Work &mdash; <a href="https://github.com/waller314">@waller314</a> @
+      <a href="https://www.pulsegen.io/">Pulsegen</a></b>
+      <br /><br />
+      <img
+        src="https://streak-stats.demolab.com?user=waller314&theme=dark&hide_border=true&card_width=400"
+        alt="waller314 contribution streak"
+      />
+    </td>
+  </tr>
+</table>
+
+<sub>Work repositories are private; only aggregate contribution counts are shown.</sub>
