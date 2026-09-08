@@ -144,14 +144,6 @@ to reach me **adityarajsingh64@gmail.com**
   </a>
 </p>
 
-<p>
-  &nbsp;<img
-    align="center"
-    src="https://github-readme-stats.vercel.app/api?username=dinowithcurls&show_icons=true&locale=en"
-    alt="dinowithcurls"
-  />
-</p>
-
 <h3 align="left">GitHub Activity:</h3>
 
 <table>
