@@ -6,7 +6,7 @@ I'm a full stack engineer, leaning frontend, with four years at startups.
 <a href="mailto:adityarajsingh64@gmail.com"><img src="assets/contact-email.svg" alt="Email: adityarajsingh64@gmail.com" height="24" /></a>
 </p>
 
-### Fixes in other projects
+### OSS Contributions
 
 <!-- oss:start -->
 <a href="https://github.com/puckeditor/puck/pull/1956"><img src="assets/pr-puck-1956.svg" alt="puckeditor/puck#1956, open: fix: apply defaultProps to loaded data in Puck components" width="100%" /></a>
