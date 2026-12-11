@@ -1,29 +1,23 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Aditya Raj Singh: full stack engineer, leaning frontend. Building Workouter; contributing to Carbon and Puck." width="100%" />
+I'm a full stack engineer, leaning frontend, with four years at startups.
+
+<p>
+<a href="https://dinowithcurls.github.io"><img src="assets/contact-website.svg" alt="Website: dinowithcurls.github.io" height="24" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/adityarsingh-314159/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" height="24" /></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:adityarajsingh64@gmail.com"><img src="assets/contact-email.svg" alt="Email: adityarajsingh64@gmail.com" height="24" /></a>
 </p>
 
-<p align="center">
-  <a href="https://dinowithcurls.github.io"><img src="https://img.shields.io/badge/website-dinowithcurls.github.io-282828?style=flat-square&labelColor=1d2021&color=fabd2f" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/adityarsingh-314159/"><img src="https://img.shields.io/badge/linkedin-adityarsingh-282828?style=flat-square&labelColor=1d2021&color=83a598" alt="LinkedIn" /></a>
-  <a href="mailto:adityarajsingh64@gmail.com"><img src="https://img.shields.io/badge/email-adityarajsingh64@gmail.com-282828?style=flat-square&labelColor=1d2021&color=8ec07c" alt="Email" /></a>
-</p>
+### Fixes in other projects
 
-### Projects
+<!-- oss:start -->
+<a href="https://github.com/puckeditor/puck/pull/1956"><img src="assets/pr-puck-1956.svg" alt="puckeditor/puck#1956, open: fix: apply defaultProps to loaded data in Puck components" width="100%" /></a>
+<a href="https://github.com/onmotion/react-native-autocomplete-dropdown/pull/118"><img src="assets/pr-react-native-autocomplete-dropdown-118.svg" alt="onmotion/react-native-autocomplete-dropdown#118, open: Allow usage of dataSet ID as a filter parameter." width="100%" /></a>
+<a href="https://github.com/carbon-design-system/carbon/pull/24375"><img src="assets/pr-carbon-24375.svg" alt="carbon-design-system/carbon#24375, merged: fix(layer): keep explicit level on nested cds-layer" width="100%" /></a>
+<!-- oss:end -->
 
-<p align="center">
-  <a href="https://github.com/DinoWithCurls/workouter-api"><img src="assets/workouter-api.svg" alt="workouter-api: Go backend where an LLM plans my gym training" width="49%" /></a>
-  <a href="https://github.com/DinoWithCurls/workouter"><img src="assets/workouter.svg" alt="workouter: the Android app I log sessions with" width="49%" /></a>
-  <a href="https://github.com/DinoWithCurls/type-duel"><img src="assets/type-duel.svg" alt="type-duel: real-time typing races" width="49%" /></a>
-  <a href="https://github.com/DinoWithCurls/dinowithcurls.github.io"><img src="assets/dinowithcurls.svg" alt="dinowithcurls.github.io: my site" width="49%" /></a>
-</p>
+### Activity
 
-### Open source
+<img src="assets/activity-DinoWithCurls.svg" alt="Contributions per week over the past year on @DinoWithCurls, with the current streak in full colour." width="100%" />
 
-- [carbon-design-system/carbon#24375](https://github.com/carbon-design-system/carbon/pull/24375) &nbsp;merged
-- [puckeditor/puck#1956](https://github.com/puckeditor/puck/pull/1956) &nbsp;in review
+### What I work with
 
-### Tools I use
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,react,nodejs,django,postgres,mysql,mongodb,docker,githubactions&perline=12" alt="TypeScript, JavaScript, Python, Go, React, Node.js, Django, PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions" />
-</p>
+<img src="assets/stack.svg" alt="Frontend: TypeScript, JavaScript, React, Expo, Tailwind CSS, Vite. Backend: Go, Node.js, Express, Python, Django. Data and tools: PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, Jest." width="100%" />
