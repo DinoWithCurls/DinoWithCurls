@@ -1,171 +1,23 @@
-<h1 align="center">Hi 👋 I'm Aditya</h1>
-<h3 align="center">A passionate software developer from India</h3>
+I'm a full stack engineer, leaning frontend, with four years at startups.
 
-- 💬 Ask me about **React Native, React, Django, NodeJS and TypeScript** - 📫 How
-to reach me **adityarajsingh64@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://twitter.com/dinowithcurls" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
-      alt="dinowithcurls"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://linkedin.com/in/adityarsingh-314159" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="adityarsingh-314159"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://www.hackerrank.com/adityarajsingh64" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-      alt="adityarajsingh64"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://www.leetcode.com/adityarajsingh64" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg"
-      alt="adityarajsingh64"
-      height="30"
-      width="40"
-  /></a>
+<p>
+<a href="https://dinowithcurls.github.io"><img src="assets/contact-website.svg" alt="Website: dinowithcurls.github.io" height="24" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/adityarsingh-314159/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" height="24" /></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:adityarajsingh64@gmail.com"><img src="assets/contact-email.svg" alt="Email: adityarajsingh64@gmail.com" height="24" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-      alt="git"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://graphql.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg"
-      alt="graphql"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
-      alt="java"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a
-    href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-    target="_blank"
-    rel="noreferrer"
-  >
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-      alt="javascript"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-      alt="mongodb"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-      alt="nodejs"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg"
-      alt="opencv"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-      alt="python"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-      alt="react"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-    <img
-      src="https://reactnative.dev/img/header_logo.svg"
-      alt="reactnative"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg"
-      alt="tensorflow"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"
-      alt="typescript"
-      width="40"
-      height="40"
-    />
-  </a>
-</p>
+### OSS Contributions
 
-<h3 align="left">GitHub Activity:</h3>
+<!-- oss:start -->
+<a href="https://github.com/puckeditor/puck/pull/1956"><img src="assets/pr-puck-1956.svg" alt="puckeditor/puck#1956, open: fix: apply defaultProps to loaded data in Puck components" width="100%" /></a>
+<a href="https://github.com/onmotion/react-native-autocomplete-dropdown/pull/118"><img src="assets/pr-react-native-autocomplete-dropdown-118.svg" alt="onmotion/react-native-autocomplete-dropdown#118, open: Allow usage of dataSet ID as a filter parameter." width="100%" /></a>
+<a href="https://github.com/carbon-design-system/carbon/pull/24375"><img src="assets/pr-carbon-24375.svg" alt="carbon-design-system/carbon#24375, merged: fix(layer): keep explicit level on nested cds-layer" width="100%" /></a>
+<!-- oss:end -->
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <b>Personal &mdash; <a href="https://github.com/DinoWithCurls">@DinoWithCurls</a></b>
-      <br /><br />
-      <img
-        src="https://streak-stats.demolab.com?user=DinoWithCurls&theme=dark&hide_border=true&card_width=400"
-        alt="DinoWithCurls contribution streak"
-      />
-    </td>
-    <td align="center" width="50%">
-      <b>Work &mdash; <a href="https://github.com/waller314">@waller314</a> @
-      <a href="https://www.pulsegen.io/">Pulsegen</a></b>
-      <br /><br />
-      <img
-        src="https://streak-stats.demolab.com?user=waller314&theme=dark&hide_border=true&card_width=400"
-        alt="waller314 contribution streak"
-      />
-    </td>
-  </tr>
-</table>
+### Activity
 
-<sub>Work repositories are private; only aggregate contribution counts are shown.</sub>
+<img src="assets/activity-DinoWithCurls.svg" alt="Contributions per week over the past year on @DinoWithCurls, with the current streak in full colour." width="100%" />
+
+### What I work with
+
+<img src="assets/stack.svg" alt="Frontend: TypeScript, JavaScript, React, Expo, Tailwind CSS, Vite. Backend: Go, Node.js, Express, Python, Django. Data and tools: PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, Jest." width="100%" />
