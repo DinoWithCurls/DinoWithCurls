@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330">
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fabd2f"/><stop offset="1" stop-color="#fe8019"/></linearGradient></defs>
+<style>text{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+.l{opacity:0;animation:in .4s ease forwards}
+.c{animation:blink 1.1s steps(1) infinite}
+@keyframes in{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.c{animation:none}}
+</style>
+<rect x="1.5" y="9.5" width="877" height="319" rx="8" fill="#1d2021" stroke="url(#g)" stroke-width="2"/>
+<rect x="18" y="2" width="70.6" height="16" fill="#1d2021"/>
+<text x="26" y="14" font-size="13" fill="#fabd2f"> kitty </text>
+<text class="l" style="animation-delay:0.1s" x="32" y="52" font-size="15"><tspan fill="#b8bb26">aditya</tspan><tspan fill="#7c6f64">@</tspan><tspan fill="#83a598">dinowithcurls</tspan> <tspan fill="#d3869b">~</tspan><tspan fill="#a89984"> $ </tspan><tspan fill="#ebdbb2">whoami</tspan></text>
+<text class="l" style="animation-delay:.5s" x="32" y="98" font-size="34" font-weight="700" fill="#ebdbb2">Aditya Raj Singh</text>
+<text class="l" style="animation-delay:0.7s" x="32" y="128" font-size="15"><tspan fill="#a89984">full stack engineer · leaning frontend · ~4 years · India</tspan></text>
+<text class="l" style="animation-delay:1.1s" x="32" y="176" font-size="15"><tspan fill="#b8bb26">aditya</tspan><tspan fill="#7c6f64">@</tspan><tspan fill="#83a598">dinowithcurls</tspan> <tspan fill="#d3869b">~</tspan><tspan fill="#a89984"> $ </tspan><tspan fill="#ebdbb2">cat now.md</tspan></text>
+<text class="l" style="animation-delay:1.5s" x="32" y="206" font-size="14"><tspan fill="#fabd2f">▸ </tspan><tspan fill="#ebdbb2">building </tspan><tspan fill="#8ec07c">workouter</tspan><tspan fill="#a89984">: an LLM agent plans my gym days, code checks each plan</tspan></text>
+<text class="l" style="animation-delay:1.7s" x="32" y="232" font-size="14"><tspan fill="#fabd2f">▸ </tspan><tspan fill="#ebdbb2">open source: </tspan><tspan fill="#8ec07c">carbon</tspan><tspan fill="#a89984"> (merged) · </tspan><tspan fill="#8ec07c">puck</tspan><tspan fill="#a89984"> (in review)</tspan></text>
+<text class="l" style="animation-delay:1.9s" x="32" y="258" font-size="14"><tspan fill="#fabd2f">▸ </tspan><tspan fill="#ebdbb2">previously </tspan><tspan fill="#a89984">Pulsegen (AI copilot, search, perf) · Holidify</tspan></text>
+<g class="l" style="animation-delay:2.2s"><text x="32" y="304" font-size="15"><tspan fill="#b8bb26">aditya</tspan><tspan fill="#7c6f64">@</tspan><tspan fill="#83a598">dinowithcurls</tspan> <tspan fill="#d3869b">~</tspan><tspan fill="#a89984"> $ </tspan><tspan fill="#ebdbb2"></tspan></text><rect class="c" x="257.75" y="291" width="9" height="17" fill="#ebdbb2"/></g>
+</svg>
